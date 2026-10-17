@@ -53,13 +53,14 @@ The E2E tests mock the backend responses with Playwright (`page.route`), so the 
 
 ### End-to-end test results
 
-<!-- Screenshot: output of `npm run test:e2e`
+
 
 
 
 ### Coverage report
 
 <img width="972" height="732" alt="image" src="https://github.com/user-attachments/assets/f3b36574-165f-4b5a-9e24-c2df06ffaea3" />
+
 
 <img width="847" height="472" alt="image" src="https://github.com/user-attachments/assets/ca99a040-df29-4bc0-9ec9-191be4308349" />
 
