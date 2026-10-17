@@ -53,6 +53,7 @@ The E2E tests mock the backend responses with Playwright (`page.route`), so the 
 
 ### End-to-end test results
 
+<img width="862" height="972" alt="image" src="https://github.com/user-attachments/assets/566c0745-f287-42e4-b78c-5e68bd26a644" />
 
 
 
