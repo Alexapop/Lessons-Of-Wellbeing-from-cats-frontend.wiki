@@ -6,6 +6,7 @@ The frontend is a **Vue 3 single-page application**, built with **Vite**. It sep
 
 The main application code is organized as follows:
 
+```
 src/
 ├── assets/           # Shared styles
 ├── components/       # UI components grouped by feature
@@ -22,3 +23,4 @@ src/
 ├── views/            # Public pages, authentication forms, and user/admin views
 ├── App.vue           # Shared layout and routed content
 └── main.js           # Application initialization
+```
