@@ -6,7 +6,7 @@
 
 ### [Project Management & User Stories](https://github.com/Alexapop/Lessons-Of-Wellbeing-from-cats-frontend/wiki/Project-Management-&-User-Stories)
 
-### [Security](https://github.com/Alexapop/Lessons-Of-Wellbeing-from-cats-frontend/wiki/Security)
+### [Security & Authentication](https://github.com/Alexapop/Lessons-Of-Wellbeing-from-cats-frontend/wiki/Security-&-Authentication)
 
 ### [API Integration](https://github.com/Alexapop/Lessons-Of-Wellbeing-from-cats-frontend/wiki/API-Integration)
 
