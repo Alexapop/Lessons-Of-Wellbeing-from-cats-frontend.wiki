@@ -5,10 +5,10 @@ Each user story included acceptance criteria written in Gherkin format (Given, W
 * **Jira Board
 *Note: Because our official Jira project is private, the screenshots below serve as visual documentation of our project tracking, active sprints, and task breakdown.*
 
-<img width="1600" height="560" alt="image" src="https://github.com/user-attachments/assets/5b155455-a82a-43fa-8152-0f7dc1e63ded" />
+<img width="1400" height="560" alt="image" src="https://github.com/user-attachments/assets/5b155455-a82a-43fa-8152-0f7dc1e63ded" />
 
 
-<img width="1600" height="560" alt="image" src="https://github.com/user-attachments/assets/4f06149d-ba7e-418f-ae65-4b1d567ef64c" />
+<img width="1400" height="560" alt="image" src="https://github.com/user-attachments/assets/4f06149d-ba7e-418f-ae65-4b1d567ef64c" />
 
 
 <img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/4e49dd5e-5512-4164-80f4-66fe3e2dfca3" />
