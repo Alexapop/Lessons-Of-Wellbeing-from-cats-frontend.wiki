@@ -114,17 +114,3 @@ Both forms show inline validation messages and prevent duplicate submissions whi
 Client-side validation provides immediate feedback; API validation remains necessary.
 
 ---
-
-### Authentication Errors
-
-`src/services/authService.js` converts authentication errors into user-facing messages:
-
-| Response or failure | Frontend feedback |
-|---|---|
-| Login `401` | Invalid email or password |
-| Login or registration `400` | Check the submitted details |
-| Registration `409` | An account with this email already exists |
-| No HTTP response | Unable to reach the server |
-| Other authentication errors | Sign-in or account creation temporarily unavailable |
-
-Protected profile, booking, and administration flows handle `401` responses by clearing authentication where implemented. Error handling is performed in the relevant stores and views; there is no shared response interceptor for automatic session recovery.
