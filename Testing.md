@@ -33,9 +33,9 @@ The E2E tests mock the backend responses with Playwright (`page.route`), so the 
 
 ### Unit test results
 
-<!-- Screenshot: output of `npm run test:unit`
+<img width="935" height="371" alt="image" src="https://github.com/user-attachments/assets/18913097-46e3-41b4-8ee1-bbe59020b884" />
 
-> 📸 _Screenshot to be added._
+
 
 ## End-to-end tests
 
@@ -59,6 +59,8 @@ The E2E tests mock the backend responses with Playwright (`page.route`), so the 
 
 ### Coverage report
 
-<!-- Screenshot: coverage summary in the terminal>
+<img width="972" height="732" alt="image" src="https://github.com/user-attachments/assets/f3b36574-165f-4b5a-9e24-c2df06ffaea3" />
+
+<img width="847" height="472" alt="image" src="https://github.com/user-attachments/assets/ca99a040-df29-4bc0-9ec9-191be4308349" />
 
 
