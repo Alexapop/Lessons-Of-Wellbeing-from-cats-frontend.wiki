@@ -1,5 +1,3 @@
-# Getting Started — Frontend
-
 This guide explains how to set up and run the **Lessons of Wellbeing from Cats** frontend locally. The application is built with Vue.js and Vite, and connects to a separate backend API.
 
 ## Requirements
@@ -26,10 +24,6 @@ cd Lessons-Of-Wellbeing-from-cats-frontend
 ```
 
 Open the project folder in Visual Studio Code:
-
-```bash
-code .
-```
 
 ## 2. Install dependencies
 
